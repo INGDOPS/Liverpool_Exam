@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Liverpool QA Automation Exam" parallel="false">
+    <test name="Liverpool shopping flow tests">
+        <classes>
+            <class name="com.liverpool.tests.LiverpoolShoppingFlowTest"/>
+            <class name="com.liverpool.tests.LiverpoolNegativeAndEdgeCasesTest"/>
+        </classes>
+    </test>
+</suite>
