@@ -162,14 +162,3 @@ git remote add origin <url-del-repositorio>
 git push -u origin main
 ```
 
-## Video de explicación sugerido
-
-Estructura recomendada para el video:
-
-1. Explicar el alcance del examen.
-2. Mostrar arquitectura del framework.
-3. Explicar Page Object Model.
-4. Mostrar `DataProvider` con productos solicitados.
-5. Ejecutar `mvn clean test`.
-6. Mostrar evidencias: consola, screenshots en fallos y reporte TestNG.
-7. Explicar riesgos y mejoras.
