@@ -1,4 +1,4 @@
-package com.liverpool.utils;
+package com.liverpool.liverpool.utils;
 
 public final class ConfigReader {
     private ConfigReader() {}

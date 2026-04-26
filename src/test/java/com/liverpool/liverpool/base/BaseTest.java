@@ -1,7 +1,7 @@
-package com.liverpool.base;
+package com.liverpool.liverpool.base;
 
-import com.liverpool.utils.ConfigReader;
-import com.liverpool.utils.ScreenshotUtil;
+import com.liverpool.liverpool.utils.ConfigReader;
+import com.liverpool.liverpool.utils.ScreenshotUtil;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;

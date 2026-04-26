@@ -1,7 +1,7 @@
 package com.liverpool.tests;
 
-import com.liverpool.base.BaseTest;
-import com.liverpool.pages.HomePage;
+import com.liverpool.liverpool.base.BaseTest;
+import com.liverpool.liverpool.pages.HomePage;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 

@@ -1,4 +1,4 @@
-package com.liverpool.pages;
+package com.liverpool.liverpool.pages;
 
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedConditions;

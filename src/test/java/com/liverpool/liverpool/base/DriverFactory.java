@@ -1,4 +1,4 @@
-package com.liverpool.base;
+package com.liverpool.liverpool.base;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.WebDriver;

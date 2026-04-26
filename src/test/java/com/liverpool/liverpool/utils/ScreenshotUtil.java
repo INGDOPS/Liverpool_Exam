@@ -1,4 +1,4 @@
-package com.liverpool.utils;
+package com.liverpool.liverpool.utils;
 
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
